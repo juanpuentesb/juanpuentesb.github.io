@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:58:52.740Z",
+  "lastUpdated": "2026-12-06T20:59:11.874Z",
   "etoro": {
     "displayName": "Juan Puentes Botero",
     "username": "Juanpuentesb",
@@ -28,9 +28,9 @@
     "followers": "11,700",
     "likes": "120,300",
     "summary": "161 following / 11,700 followers / 120,300 likes",
-    "sourceNote": "Updated from Juan's public TikTok profile page.",
+    "sourceNote": "Automated TikTok refresh was blocked; retaining last known public stats.",
     "title": "Juan Puentes on TikTok",
-    "isBlocked": false
+    "isBlocked": true
   },
   "sources": {
     "etoro": "https://www.etoro.com/api/logininfo/v1.1/users/juanpuentesb",
