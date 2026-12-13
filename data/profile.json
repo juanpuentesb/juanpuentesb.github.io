@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T06:13:08.237Z",
+  "lastUpdated": "2026-12-13T04:57:10.791Z",
   "etoro": {
     "displayName": "Juan Puentes Botero",
     "username": "Juanpuentesb",
@@ -18,16 +18,17 @@
   },
   "instagram": {
     "followers": "",
-    "posts": "",
     "aumDisplay": "$910k+ AUM",
     "socialProofDetail": "Updated from Juan's public Instagram profile metadata.",
-    "summary": "5,240 followers / 214 posts"
+    "summary": "5,240 followers / 214 posts",
+    "posts": "",
+    "error": "429 Too Many Requests"
   },
   "tiktok": {
     "following": "163",
-    "followers": "11,700",
-    "likes": "120,600",
-    "summary": "163 following / 11,700 followers / 120,600 likes",
+    "followers": "11,900",
+    "likes": "126,100",
+    "summary": "163 following / 11,900 followers / 126,100 likes",
     "sourceNote": "Updated from Juan's public TikTok profile page.",
     "title": "Juan Puentes on TikTok",
     "isBlocked": false
